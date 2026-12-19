@@ -1,6 +1,8 @@
 # Frost Hollow Family Resort - Signature Assignment, Final Deliverable
 
-**Before you upload:** search all 4 `.html` files for `Your Name` and replace it with your name.
+Lizbeth Gonzalez 
+ITC 2400 - Web and Mobile Development 
+Northeastern University
 
 ## Complete site map
 ```
@@ -10,7 +12,7 @@ services.html  Guest Services & Hours
 contact.html   Contact & Reservations (JavaScript-validated form)
 css/styles.css External style sheet (responsive)
 js/contact-validation.js
-images/        Original illustrations (no copyright restrictions)
+images/        Photography sourced from Pexels
 ```
 
 ## JavaScript form validation (`js/contact-validation.js`)
