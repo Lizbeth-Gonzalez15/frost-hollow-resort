@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Frost Hollow Family Resort to ask about rooms, ski school, group trips, or special requests.">
+  <title>Contact &amp; Reservations | Frost Hollow Family Resort</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="banner banner-contact">
+    <div class="banner-text">
+      <h1 class="page-title">Contact &amp; Reservations</h1>
+      <p class="tagline">Frost Hollow Family Resort &middot; Tell us about your family's winter trip</p>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="28" height="28"> Frost Hollow</a>
+      <ul>
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="rooms.html">Rooms &amp; Rates</a></li>
+        <li><a class="nav-link" href="services.html">Guest Services</a></li>
+        <li><a class="nav-link" href="contact.html" aria-current="page">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="section">
+      <div class="container form-layout">
+        <div class="contact-card">
+          <h2>Send Us a Message</h2>
+          <p>Fill out the form below and our reservations team will reply within one business day. Fields marked <span class="req">*</span> are required.</p>
+
+          <div id="form-summary" class="form-summary" role="alert" aria-live="assertive" tabindex="-1" hidden></div>
+
+          <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+            <fieldset>
+              <legend>Your Information</legend>
+              <div class="form-row">
+                <div class="field">
+                  <label for="firstName">First Name <span class="req">*</span></label>
+                  <input type="text" id="firstName" name="firstName" autocomplete="given-name"
+                         required minlength="2" maxlength="40"
+                         pattern="[A-Za-zÀ-ÿ' \-]{2,40}"
+                         title="2-40 letters; spaces, hyphens and apostrophes are allowed"
+                         placeholder=" " aria-describedby="firstName-error">
+                  <p class="error-msg" id="firstName-error"></p>
+                </div>
+                <div class="field">
+                  <label for="lastName">Last Name <span class="req">*</span></label>
+                  <input type="text" id="lastName" name="lastName" autocomplete="family-name"
+                         required minlength="2" maxlength="40"
+                         pattern="[A-Za-zÀ-ÿ' \-]{2,40}"
+                         title="2-40 letters; spaces, hyphens and apostrophes are allowed"
+                         placeholder=" " aria-describedby="lastName-error">
+                  <p class="error-msg" id="lastName-error"></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">Email Address <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email"
+                         required maxlength="80"
+                         pattern="[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"
+                         title="Enter an email such as name@example.com"
+                         placeholder=" " aria-describedby="email-hint email-error">
+                  <p class="hint" id="email-hint">Example: name@example.com</p>
+                  <p class="error-msg" id="email-error"></p>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel"
+                         pattern="\(?[0-9]{3}\)?[\-. ]?[0-9]{3}[\-. ]?[0-9]{4}"
+                         title="10-digit U.S. phone number, e.g. 970-555-0142"
+                         placeholder=" " aria-describedby="phone-hint phone-error">
+                  <p class="hint" id="phone-hint">Optional. Format: 970-555-0142</p>
+                  <p class="error-msg" id="phone-error"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="street">Street Address</label>
+                <input type="text" id="street" name="street" autocomplete="address-line1" maxlength="80" placeholder=" ">
+              </div>
+              <div class="form-row three">
+                <div class="field">
+                  <label for="city">City <span class="req">*</span></label>
+                  <input type="text" id="city" name="city" autocomplete="address-level2"
+                         required minlength="2" maxlength="50"
+                         pattern="[A-Za-zÀ-ÿ.' \-]{2,50}"
+                         title="2-50 letters"
+                         placeholder=" " aria-describedby="city-error">
+                  <p class="error-msg" id="city-error"></p>
+                </div>
+                <div class="field">
+                  <label for="state">State <span class="req">*</span></label>
+                  <select id="state" name="state" autocomplete="address-level1" required aria-describedby="state-error">
+                    <option value="">Select...</option>
+                    <option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option>
+                    <option>CO</option><option>CT</option><option>DE</option><option>DC</option><option>FL</option>
+                    <option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option>
+                    <option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option>
+                    <option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option>
+                    <option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option>
+                    <option>NJ</option><option>NM</option><option>NY</option><option>NC</option><option>ND</option>
+                    <option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option>
+                    <option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option>
+                    <option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option>
+                    <option>WY</option>
+                  </select>
+                  <p class="error-msg" id="state-error"></p>
+                </div>
+                <div class="field">
+                  <label for="zip">ZIP Code <span class="req">*</span></label>
+                  <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric"
+                         required maxlength="10" pattern="[0-9]{5}(-[0-9]{4})?"
+                         title="5-digit ZIP code, or ZIP+4 such as 80424-1234"
+                         placeholder=" " aria-describedby="zip-error">
+                  <p class="error-msg" id="zip-error"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your Trip</legend>
+              <div class="form-row">
+                <div class="field">
+                  <label for="arrival">Arrival Date <span class="req">*</span></label>
+                  <input type="date" id="arrival" name="arrival" required
+                         min="2026-11-27" max="2027-04-10" aria-describedby="arrival-error">
+                  <p class="error-msg" id="arrival-error"></p>
+                </div>
+                <div class="field">
+                  <label for="departure">Departure Date <span class="req">*</span></label>
+                  <input type="date" id="departure" name="departure" required
+                         min="2026-11-28" max="2027-04-11" aria-describedby="departure-error">
+                  <p class="error-msg" id="departure-error"></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="adults">Adults (13+) <span class="req">*</span></label>
+                  <input type="number" id="adults" name="adults" required min="1" max="8" value="2" aria-describedby="adults-error">
+                  <p class="error-msg" id="adults-error"></p>
+                </div>
+                <div class="field">
+                  <label for="children">Children (12 &amp; under)</label>
+                  <input type="number" id="children" name="children" min="0" max="7" value="0" aria-describedby="children-error">
+                  <p class="error-msg" id="children-error"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="roomType">Preferred Accommodation <span class="req">*</span></label>
+                <select id="roomType" name="roomType" required aria-describedby="roomType-error">
+                  <option value="">Choose a room type...</option>
+                  <option value="lodge-queen">Lodge Double Queen (sleeps 4)</option>
+                  <option value="bunk-suite">Family Bunk Suite (sleeps 6)</option>
+                  <option value="loft">Slopeside Loft (sleeps 6)</option>
+                  <option value="cabin">Two-Bedroom Pine Cabin (sleeps 8)</option>
+                  <option value="unsure">Not sure yet - please recommend</option>
+                </select>
+                <p class="error-msg" id="roomType-error"></p>
+              </div>
+              <div class="field">
+                <span class="label" id="interests-label">Interested In</span>
+                <div class="choice-group" role="group" aria-labelledby="interests-label">
+                  <label><input type="checkbox" name="interests" value="ski-school"> Kids' ski school</label>
+                  <label><input type="checkbox" name="interests" value="lift-tickets"> Lift tickets</label>
+                  <label><input type="checkbox" name="interests" value="rentals"> Equipment rentals</label>
+                  <label><input type="checkbox" name="interests" value="dining-plan"> Dining plan</label>
+                  <label><input type="checkbox" name="interests" value="childcare"> Childcare</label>
+                  <label><input type="checkbox" name="interests" value="shuttle"> Airport shuttle</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your Message</legend>
+              <div class="field">
+                <span class="label" id="reason-label">Reason for Contacting Us <span class="req">*</span></span>
+                <div class="choice-group" role="radiogroup" aria-labelledby="reason-label" aria-describedby="reason-error">
+                  <label><input type="radio" id="reason-reservation" name="reason" value="reservation" required> New reservation</label>
+                  <label><input type="radio" name="reason" value="question"> General question</label>
+                  <label><input type="radio" name="reason" value="group"> Group or school trip</label>
+                  <label><input type="radio" name="reason" value="accessibility"> Accessibility request</label>
+                </div>
+                <p class="error-msg" id="reason-error"></p>
+              </div>
+              <div class="field">
+                <label for="message">Message <span class="req">*</span></label>
+                <textarea id="message" name="message" required minlength="10" maxlength="1000"
+                          placeholder=" " aria-describedby="message-hint message-error"></textarea>
+                <p class="hint" id="message-hint">10-1,000 characters. Tell us your kids' ages and skiing levels so we can tailor suggestions.</p>
+                <p class="error-msg" id="message-error"></p>
+              </div>
+              <div class="field">
+                <label class="choice-group" style="margin:0"><input type="checkbox" id="newsletter" name="newsletter" value="yes"> Send me snow reports and family deals by email</label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Send Message</button>
+              <button type="reset" class="btn btn-outline">Clear Form</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-labelledby="reach-heading">
+          <h2 id="reach-heading">Reach Us Directly</h2>
+          <ul class="contact-details">
+            <li><strong>Reservations:</strong><br>(970) 555-0142</li>
+            <li><strong>Email:</strong><br><a href="mailto:stay@frosthollow.example">stay@frosthollow.example</a></li>
+            <li><strong>Address:</strong><br>1 Frost Hollow Road<br>Pine Ridge, CO 80424</li>
+            <li><strong>Reservations hours:</strong><br>Daily, 7:00 a.m. - 9:00 p.m. Mountain Time</li>
+          </ul>
+          <img src="images/room-loft.jpg" width="800" height="520" alt="Illustration of a timber lodge at sunrise in the snowy mountains" style="border-radius:10px;margin-top:1rem">
+          <p class="hint" style="margin-top:1rem">See every service and its hours on our <a href="services.html">Guest Services</a> page.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong>Frost Hollow Family Resort</strong>
+          <p>1 Frost Hollow Road, Pine Ridge, CO 80424<br>(970) 555-0142 &middot; <a href="mailto:stay@frosthollow.example">stay@frosthollow.example</a></p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <strong>Explore</strong>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms &amp; Rates</a></li>
+            <li><a href="services.html">Guest Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <div>
+          <strong>Season</strong>
+          <p>Nov 27, 2026 - Apr 11, 2027<br>Lifts 8:30 a.m. - 4:00 p.m.</p>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Frost Hollow Family Resort, a fictional resort created for a web design course. Website designed by Lizbeth Gonzalez. Photography sourced from Pexels.</p>
+    </div>
+  </footer>
+  <script src="js/contact-validation.js"></script>
+</body>
+</html>
